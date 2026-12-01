@@ -23,7 +23,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 | 4 | Array List | A dynamic array list: insert, remove, search | |
 | 5 | Linked List | Singly linked list: inserts, delete, deep copy | [view](https://github.com/BaraaAlkhalidi99/BaraaAlkhalidi99.github.io/tree/main/labs/lab05-linked-list) |
 | 6 | Array-Based Linked List & Recursion | A linked list inside an array; recursive functions | |
-| 7 | Stacks & Queues | Array and linked stacks, circular and linked queues, bracket checker | [view](https://github.com/BaraaAlkhalidi99/BaraaAlkhalidi99.github.io/tree/main/labs/lab07-stacks-queue) |
+| 7 | Stacks & Queues | Array and linked stacks, circular and linked queues, bracket checker | [view](https://github.com/BaraaAlkhalidi99/BaraaAlkhalidi99.github.io/tree/main/labs/lab07-stacks-queues) |
 | 8 | Searching & Hashing | Sequential, binary, interpolation search; hash tables |  |
 | 9 | Sorting | Selection, insertion, merge and quick sort |  |
 
