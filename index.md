@@ -1,5 +1,5 @@
 ---
-title: BaraaAlkhalidi99
+title: Baraa Alkhalidi
 ---
 
 # Hi, I'm Baraa Alkhalidi 👋
